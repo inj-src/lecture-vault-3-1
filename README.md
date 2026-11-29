@@ -25,10 +25,12 @@ The audio files themselves are kept locally and are git-ignored because of their
 ### CSE 3103: Theory of Computation
 - [TOC - 1](3103%20-%20TOC/TOC%20-%201.md): Intro to ToC (automata, computability, complexity), machine hierarchy, DFA basics
 - [TOC - 2](3103%20-%20TOC/TOC%20-%202.md): Math preliminaries (sets, strings, languages, closures), formal DFA definition, dead states, five worked DFA examples
+- [TOC - 3](3103%20-%20TOC/TOC%20-%203.md): DFA design patterns (ends with 01, starts/ends with 01 variants), complement construction (no `aabb`, at most one `b`, no two equal neighbours), transition tables, extended transition function
 
 ### CSE 3105: Computer Interfacing and Embedded Systems
 - [CIES - 1](3105%20-%20CIES/CIES%20-%201.md): Computer interfacing, embedded systems, Arduino vs. STM32, embedded system characteristics
 - [CIES - 2](3105%20-%20CIES/CIES%20-%202.md): IoT vs. CPS, edge computing and security, real-time constraints, 5-step design process
+- [CIES - 3](3105%20-%20CIES/CIES%20-%203.md): STM32F103C8T6 Blue Pill: part-number decoding, pinout and pin groups, 3.3 V vs. 5 V tolerance, clock sources (HSI, LSI, HSE, LSE), VBAT and RTC backup
 
 ### CSE 3107: Computer Architecture
 - CA - 1: *not recorded*
