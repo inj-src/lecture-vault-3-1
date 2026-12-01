@@ -23,6 +23,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [DBS - 3](3101%20-%20DBS/DBS%20-%203.md): Remaining file-system drawbacks (isolation, integrity, security, access, durability), data models, relational model basics
 - [DBS - 4](3101%20-%20DBS/DBS%20-%204.md): Keys in the relational model: super key, candidate key, primary key, natural vs. surrogate keys, foreign keys and referential integrity
 - [DBS - 5 (M)](3101%20-%20DBS/DBS%20-%205%20(M).md): *(teacher M)* Database design with the ER model: design phases, entity and relationship sets, descriptive attributes, complex attributes, mapping cardinalities
+- [DBS - 6](3101%20-%20DBS/DBS%20-%206.md): Lab orientation: XAMPP or MySQL Workbench setup, cumulative Google Doc lab log, session time split, 45-mark lab performance policy
 
 ### CSE 3103: Theory of Computation
 - [TOC - 1](3103%20-%20TOC/TOC%20-%201.md): Intro to ToC (automata, computability, complexity), machine hierarchy, DFA basics
