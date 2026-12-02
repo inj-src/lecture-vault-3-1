@@ -41,6 +41,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - CA - 1: *not recorded*
 - [CA - 2](3107%20-%20CA/CA%20-%202.md): ISA vs. microarchitecture, program execution lifecycle, transistors to CMOS logic
 - [CA - 3](3107%20-%20CA/CA%20-%203.md): CMOS logic gates, VLSI design flow, IC packaging, FPGA architecture, Verilog basics (1-bit comparator, testbench, iverilog and GTKWave)
+- [CA - 4](3107%20-%20CA/CA%20-%204.md): Combinational circuits in Verilog: module and testbench structure, operators and bit-vectors, `always @(*)` and blocking vs. non-blocking, 2:4 decoder (`assign`, `if-else`, `case`), priority encoder, MUX and DEMUX
 
 ### CSE 3109: Applied Statistics and Queuing Theory
 - [ASQT - 1](3109%20-%20ASQT/ASQT%20-%201.md): Course intro and CO/PO mapping, basics of statistics, population vs. sample, sampling errors 
