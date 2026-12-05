@@ -47,3 +47,4 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [ASQT - 1](3109%20-%20ASQT/ASQT%20-%201.md): Course intro and CO/PO mapping, basics of statistics, population vs. sample, sampling errors 
 - [ASQT - 2](3109%20-%20ASQT/ASQT%20-%202.md): Sampling methods, variable types, levels of measurement (nominal, ordinal, interval, ratio), data quality and collection, frequency distributions (class boundaries, Sturges' rule)
 - [ASQT - 3](3109%20-%20ASQT/ASQT%20-%203.md): Grouped frequency distributions (relative and cumulative frequency, class marks), bar charts, pie charts, dot plots, stem-and-leaf displays, histograms
+- [ASQT - 4](3109%20-%20ASQT/ASQT%20-%204.md): Frequency polygons, less-than and more-than ogives, distribution shapes and modality, line charts, scatter plots, summation notation, arithmetic mean (direct and coding methods)
