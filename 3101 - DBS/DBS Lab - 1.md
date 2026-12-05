@@ -1,9 +1,9 @@
 ---
-course: "CSE 3101: Database Systems (DBS)"
-class: "DBS - 6"
+course: "CSE 3102: Database Systems Sessional (DBS Lab)"
+class: "DBS Lab - 1"
 duration: "39:28"
 ---
-# DBS - 6: Lab Orientation, Tools Setup, and Evaluation Policy
+# DBS Lab - 1: Lab Orientation, Tools Setup, and Evaluation Policy
 
 ## Overview
 Subject check: DBS (confidence: high; the teacher explicitly discusses primary and foreign keys, SQL commands for creating/inserting/fetching data, XAMPP with MariaDB/MySQL, and MySQL Workbench for the Database Systems lab).
