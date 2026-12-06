@@ -30,12 +30,14 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [TOC - 2](3103%20-%20TOC/TOC%20-%202.md): Math preliminaries (sets, strings, languages, closures), formal DFA definition, dead states, five worked DFA examples
 - [TOC - 3](3103%20-%20TOC/TOC%20-%203.md): DFA design patterns (ends with 01, starts/ends with 01 variants), complement construction (no `aabb`, at most one `b`, no two equal neighbours), transition tables, extended transition function
 - [TOC - 4](3103%20-%20TOC/TOC%20-%204.md): DFA examples: binary numbers divisible by 3 and 5, digit sum divisible by 4, 10th symbol from the left is `1`, C identifiers, integer literals
+- [TOC - 5](3103%20-%20TOC/TOC%20-%205.md): DFA for floating-point literals, implicit dead-state convention, reading DFAs as regular expressions, NFA definition (transition function to the power set, transition tables)
 
 ### CSE 3105: Computer Interfacing and Embedded Systems
 - [CIES - 1](3105%20-%20CIES/CIES%20-%201.md): Computer interfacing, embedded systems, Arduino vs. STM32, embedded system characteristics
 - [CIES - 2](3105%20-%20CIES/CIES%20-%202.md): IoT vs. CPS, edge computing and security, real-time constraints, 5-step design process
 - [CIES - 3](3105%20-%20CIES/CIES%20-%203.md): STM32F103C8T6 Blue Pill: part-number decoding, pinout and pin groups, 3.3 V vs. 5 V tolerance, clock sources (HSI, LSI, HSE, LSE), VBAT and RTC backup
 - [CIES - 4](3105%20-%20CIES/CIES%20-%204.md): STM32F103 internals (Cortex-M3, memory map, clock tree), BOOT0/BOOT1 modes, flashing via SWD (ST-Link) or USB/USART, GPIO ports, LED blink (digital output)
+- [CIES - 5](3105%20-%20CIES/CIES%20-%205.md): Blue Pill electrical limits (3.3 V logic, 5 V tolerant pins, ~8 mA GPIO), GPIO ports, active-low PC13 LED in Arduino code, floating inputs and pull-up/pull-down, analog input via ADC, why PWM is needed
 
 ### CSE 3107: Computer Architecture
 - CA - 1: *not recorded*
