@@ -24,6 +24,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [DBS - 4](3101%20-%20DBS/DBS%20-%204.md): Keys in the relational model: super key, candidate key, primary key, natural vs. surrogate keys, foreign keys and referential integrity
 - [DBS - 5 (M)](3101%20-%20DBS/DBS%20-%205%20(M).md): *(teacher M)* Database design with the ER model: design phases, entity and relationship sets, descriptive attributes, complex attributes, mapping cardinalities
 - [DBS - 6](3101%20-%20DBS/DBS%20-%206.md): SQL basics: SQL standards vs. DBMS dialects, `CREATE DATABASE` and `CREATE TABLE`, numeric, string and date data types, constraints (`PRIMARY KEY`, `NOT NULL`, `UNIQUE`), preview of foreign keys and composite keys
+- [DBS - 7](3101%20-%20DBS/DBS%20-%207.md): SQL DML (`INSERT`, `UPDATE`, `DELETE`) vs. DDL (`DROP TABLE`, `ALTER TABLE` for columns and primary keys), `DELETE` vs. `DROP`, basic `SELECT` with `WHERE`, `AND`/`OR`, multi-table queries via Cartesian product and join conditions
 - [DBS Lab - 1](3101%20-%20DBS/DBS%20Lab%20-%201.md): Lab orientation: XAMPP or MySQL Workbench setup, cumulative Google Doc lab log, session time split, 45-mark lab performance policy
 
 ### CSE 3103: Theory of Computation
