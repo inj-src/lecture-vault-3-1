@@ -42,6 +42,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [CIES - 4](3105%20-%20CIES/CIES%20-%204.md): STM32F103 internals (Cortex-M3, memory map, clock tree), BOOT0/BOOT1 modes, flashing via SWD (ST-Link) or USB/USART, GPIO ports, LED blink (digital output)
 - [CIES - 5](3105%20-%20CIES/CIES%20-%205.md): Blue Pill electrical limits (3.3 V logic, 5 V tolerant pins, ~8 mA GPIO), GPIO ports, active-low PC13 LED in Arduino code, floating inputs and pull-up/pull-down, analog input via ADC, why PWM is needed
 - [CIES - 6](3105%20-%20CIES/CIES%20-%206.md): External LED blink, 12-bit ADC voltage mapping, PWM as simulated analog output (LED fading), pull-up/pull-down inputs, software button debouncing, motor drivers for the 8 mA GPIO limit
+- [CIES - 7](3105%20-%20CIES/CIES%20-%207.md): Analog vs. digital signals (no DAC on the board), resistive sensors and voltage dividers, ADC quantization and resolution, potentiometers, scaling 12-bit ADC readings to 8-bit PWM
 
 ### CSE 3107: Computer Architecture
 - CA - 1: *not recorded*
@@ -49,6 +50,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [CA - 3](3107%20-%20CA/CA%20-%203.md): CMOS logic gates, VLSI design flow, IC packaging, FPGA architecture, Verilog basics (1-bit comparator, testbench, iverilog and GTKWave)
 - [CA - 4](3107%20-%20CA/CA%20-%204.md): Combinational circuits in Verilog: module and testbench structure, operators and bit-vectors, `always @(*)` and blocking vs. non-blocking, 2:4 decoder (`assign`, `if-else`, `case`), priority encoder, MUX and DEMUX
 - [CA - 5](3107%20-%20CA/CA%20-%205.md): Sequential circuits in Verilog: edge vs. level triggering, synchronous design (state register, next-state and output logic), D flip-flop with async reset and sync enable, 7-bit register, 7-bit up-counter
+- [CA - 6](3107%20-%20CA/CA%20-%206.md): 4-bit computer roadmap (Von Neumann), ALU operation list, half/full adders, 4-bit ripple-carry adder, XOR-controlled unified adder-subtractor, carry look-ahead tradeoffs
 
 ### CSE 3109: Applied Statistics and Queuing Theory
 - [ASQT - 1](3109%20-%20ASQT/ASQT%20-%201.md): Course intro and CO/PO mapping, basics of statistics, population vs. sample, sampling errors 
@@ -56,3 +58,4 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [ASQT - 3](3109%20-%20ASQT/ASQT%20-%203.md): Grouped frequency distributions (relative and cumulative frequency, class marks), bar charts, pie charts, dot plots, stem-and-leaf displays, histograms
 - [ASQT - 4](3109%20-%20ASQT/ASQT%20-%204.md): Frequency polygons, less-than and more-than ogives, distribution shapes and modality, line charts, scatter plots, summation notation, arithmetic mean (direct and coding methods)
 - [ASQT - 5](3109%20-%20ASQT/ASQT%20-%205.md): Weighted mean (exam weighting, GPA/CGPA), combined mean of subgroups, median for ungrouped and grouped data, why the median resists outliers
+- [ASQT - 6](3109%20-%20ASQT/ASQT%20-%206.md): Quartiles, deciles and percentiles for grouped data, mode (grouped formula, nominal data), geometric and harmonic means vs. arithmetic mean, ordering of the three means, empirical mean-median-mode relationship
