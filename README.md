@@ -43,6 +43,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [CIES - 5](3105%20-%20CIES/CIES%20-%205.md): Blue Pill electrical limits (3.3 V logic, 5 V tolerant pins, ~8 mA GPIO), GPIO ports, active-low PC13 LED in Arduino code, floating inputs and pull-up/pull-down, analog input via ADC, why PWM is needed
 - [CIES - 6](3105%20-%20CIES/CIES%20-%206.md): External LED blink, 12-bit ADC voltage mapping, PWM as simulated analog output (LED fading), pull-up/pull-down inputs, software button debouncing, motor drivers for the 8 mA GPIO limit
 - [CIES - 7](3105%20-%20CIES/CIES%20-%207.md): Analog vs. digital signals (no DAC on the board), resistive sensors and voltage dividers, ADC quantization and resolution, potentiometers, scaling 12-bit ADC readings to 8-bit PWM
+- [CIES - 8](3105%20-%20CIES/CIES%20-%208.md): STM32 Blue Pill pins and the forbidden voltage region, voltage/ADC reading conversions, potentiometer as a voltage divider for the next lab, intro to UART serial communication and baud rate vs. bit rate
 
 ### CSE 3107: Computer Architecture
 - CA - 1: *not recorded*
@@ -51,6 +52,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [CA - 4](3107%20-%20CA/CA%20-%204.md): Combinational circuits in Verilog: module and testbench structure, operators and bit-vectors, `always @(*)` and blocking vs. non-blocking, 2:4 decoder (`assign`, `if-else`, `case`), priority encoder, MUX and DEMUX
 - [CA - 5](3107%20-%20CA/CA%20-%205.md): Sequential circuits in Verilog: edge vs. level triggering, synchronous design (state register, next-state and output logic), D flip-flop with async reset and sync enable, 7-bit register, 7-bit up-counter
 - [CA - 6](3107%20-%20CA/CA%20-%206.md): 4-bit computer roadmap (Von Neumann), ALU operation list, half/full adders, 4-bit ripple-carry adder, XOR-controlled unified adder-subtractor, carry look-ahead tradeoffs
+- [CA - 7](3107%20-%20CA/CA%20-%207.md): Unsigned binary multiplication, AND-plus-full-adder multiplier cell, 2x2 and 4x4 array multipliers, why naive signed multiplication fails, Booth's algorithm with a 4-bit worked trace
 
 ### CSE 3109: Applied Statistics and Queuing Theory
 - [ASQT - 1](3109%20-%20ASQT/ASQT%20-%201.md): Course intro and CO/PO mapping, basics of statistics, population vs. sample, sampling errors 
@@ -59,3 +61,4 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [ASQT - 4](3109%20-%20ASQT/ASQT%20-%204.md): Frequency polygons, less-than and more-than ogives, distribution shapes and modality, line charts, scatter plots, summation notation, arithmetic mean (direct and coding methods)
 - [ASQT - 5](3109%20-%20ASQT/ASQT%20-%205.md): Weighted mean (exam weighting, GPA/CGPA), combined mean of subgroups, median for ungrouped and grouped data, why the median resists outliers
 - [ASQT - 6](3109%20-%20ASQT/ASQT%20-%206.md): Quartiles, deciles and percentiles for grouped data, mode (grouped formula, nominal data), geometric and harmonic means vs. arithmetic mean, ordering of the three means, empirical mean-median-mode relationship
+- [ASQT - 7](3109%20-%20ASQT/ASQT%20-%207.md): Measures of dispersion: range, IQR and quartile deviation, five-number summary and box plots, Tukey's outlier fences, mean deviation, variance and standard deviation, Bessel's correction (n - 1)
