@@ -34,6 +34,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [TOC - 4](3103%20-%20TOC/TOC%20-%204.md): DFA examples: binary numbers divisible by 3 and 5, digit sum divisible by 4, 10th symbol from the left is `1`, C identifiers, integer literals
 - [TOC - 5](3103%20-%20TOC/TOC%20-%205.md): DFA for floating-point literals, implicit dead-state convention, reading DFAs as regular expressions, NFA definition (transition function to the power set, transition tables)
 - [TOC - 6](3103%20-%20TOC/TOC%20-%206.md): NFA vs. DFA, epsilon-NFA (motivated by `a*b*c*`), epsilon-closure, NFA-to-DFA conversion by subset construction (full and reachable-only)
+- [TOC - 7](3103%20-%20TOC/TOC%20-%207.md): Recap of NFA-to-DFA subset construction, epsilon-NFA to NFA conversion using epsilon-closures, worked examples on the a*b*c* epsilon-NFA and a binary-alphabet epsilon-NFA
 
 ### CSE 3105: Computer Interfacing and Embedded Systems
 - [CIES - 1](3105%20-%20CIES/CIES%20-%201.md): Computer interfacing, embedded systems, Arduino vs. STM32, embedded system characteristics
@@ -44,6 +45,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [CIES - 6](3105%20-%20CIES/CIES%20-%206.md): External LED blink, 12-bit ADC voltage mapping, PWM as simulated analog output (LED fading), pull-up/pull-down inputs, software button debouncing, motor drivers for the 8 mA GPIO limit
 - [CIES - 7](3105%20-%20CIES/CIES%20-%207.md): Analog vs. digital signals (no DAC on the board), resistive sensors and voltage dividers, ADC quantization and resolution, potentiometers, scaling 12-bit ADC readings to 8-bit PWM
 - [CIES - 8](3105%20-%20CIES/CIES%20-%208.md): STM32 Blue Pill pins and the forbidden voltage region, voltage/ADC reading conversions, potentiometer as a voltage divider for the next lab, intro to UART serial communication and baud rate vs. bit rate
+- [CIES - 9](3105%20-%20CIES/CIES%20-%209.md): Recap of analog I/O and the potentiometer, UART baud rate vs. bit rate (signal vs. data elements), TMP36 temperature sensor interfacing with 10-bit and 12-bit ADC calculations, general pattern for analog sensors
 
 ### CSE 3107: Computer Architecture
 - CA - 1: *not recorded*
@@ -62,3 +64,4 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [ASQT - 5](3109%20-%20ASQT/ASQT%20-%205.md): Weighted mean (exam weighting, GPA/CGPA), combined mean of subgroups, median for ungrouped and grouped data, why the median resists outliers
 - [ASQT - 6](3109%20-%20ASQT/ASQT%20-%206.md): Quartiles, deciles and percentiles for grouped data, mode (grouped formula, nominal data), geometric and harmonic means vs. arithmetic mean, ordering of the three means, empirical mean-median-mode relationship
 - [ASQT - 7](3109%20-%20ASQT/ASQT%20-%207.md): Measures of dispersion: range, IQR and quartile deviation, five-number summary and box plots, Tukey's outlier fences, mean deviation, variance and standard deviation, Bessel's correction (n - 1)
+- [ASQT - 8](3109%20-%20ASQT/ASQT%20-%208.md): Dispersion recap (range, IQR, box plots, outlier fences, mean deviation), variance and standard deviation, Bessel's correction and degrees of freedom, computational variance formula, grouped-data standard deviation (direct and coding methods)
