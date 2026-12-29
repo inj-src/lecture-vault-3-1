@@ -25,6 +25,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [DBS - 5 (M)](3101%20-%20DBS/DBS%20-%205%20(M).md): *(teacher M)* Database design with the ER model: design phases, entity and relationship sets, descriptive attributes, complex attributes, mapping cardinalities
 - [DBS - 6](3101%20-%20DBS/DBS%20-%206.md): SQL basics: SQL standards vs. DBMS dialects, `CREATE DATABASE` and `CREATE TABLE`, numeric, string and date data types, constraints (`PRIMARY KEY`, `NOT NULL`, `UNIQUE`), preview of foreign keys and composite keys
 - [DBS - 7](3101%20-%20DBS/DBS%20-%207.md): SQL DML (`INSERT`, `UPDATE`, `DELETE`) vs. DDL (`DROP TABLE`, `ALTER TABLE` for columns and primary keys), `DELETE` vs. `DROP`, basic `SELECT` with `WHERE`, `AND`/`OR`, multi-table queries via Cartesian product and join conditions
+- [DBS - 8](3101%20-%20DBS/DBS%20-%208.md): Multi-table joins with qualified names and table/column aliases, explicit `JOIN ... ON`, `JOIN ... USING`, `NATURAL JOIN` and its schema pitfalls, `ORDER BY`, `IN`, aggregate functions (`MAX`, `MIN`, `SUM`, `AVG`, `COUNT`)
 - [DBS Lab - 1](3101%20-%20DBS/DBS%20Lab%20-%201.md): Lab orientation: XAMPP or MySQL Workbench setup, cumulative Google Doc lab log, session time split, 45-mark lab performance policy
 
 ### CSE 3103: Theory of Computation
@@ -35,6 +36,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [TOC - 5](3103%20-%20TOC/TOC%20-%205.md): DFA for floating-point literals, implicit dead-state convention, reading DFAs as regular expressions, NFA definition (transition function to the power set, transition tables)
 - [TOC - 6](3103%20-%20TOC/TOC%20-%206.md): NFA vs. DFA, epsilon-NFA (motivated by `a*b*c*`), epsilon-closure, NFA-to-DFA conversion by subset construction (full and reachable-only)
 - [TOC - 7](3103%20-%20TOC/TOC%20-%207.md): Recap of NFA-to-DFA subset construction, epsilon-NFA to NFA conversion using epsilon-closures, worked examples on the a*b*c* epsilon-NFA and a binary-alphabet epsilon-NFA
+- [TOC - 8](3103%20-%20TOC/TOC%20-%208.md): Epsilon-NFA to DFA conversion (worked on `a*b*c*`), DFA minimization: unreachable and equivalent states, partitioning (equivalence) method with worked examples
 
 ### CSE 3105: Computer Interfacing and Embedded Systems
 - [CIES - 1](3105%20-%20CIES/CIES%20-%201.md): Computer interfacing, embedded systems, Arduino vs. STM32, embedded system characteristics
@@ -55,6 +57,7 @@ The audio files themselves are kept locally and are git-ignored because of their
 - [CA - 5](3107%20-%20CA/CA%20-%205.md): Sequential circuits in Verilog: edge vs. level triggering, synchronous design (state register, next-state and output logic), D flip-flop with async reset and sync enable, 7-bit register, 7-bit up-counter
 - [CA - 6](3107%20-%20CA/CA%20-%206.md): 4-bit computer roadmap (Von Neumann), ALU operation list, half/full adders, 4-bit ripple-carry adder, XOR-controlled unified adder-subtractor, carry look-ahead tradeoffs
 - [CA - 7](3107%20-%20CA/CA%20-%207.md): Unsigned binary multiplication, AND-plus-full-adder multiplier cell, 2x2 and 4x4 array multipliers, why naive signed multiplication fails, Booth's algorithm with a 4-bit worked trace
+- [CA - 8](3107%20-%20CA/CA%20-%208.md): Booth's multiplication Type 2 (sign-extended multiplicand shifted left), Booth multiplier hardware: B-block (add/subtract/pass-through cell), C-block control cell, 2x2 and n x n Booth array
 
 ### CSE 3109: Applied Statistics and Queuing Theory
 - [ASQT - 1](3109%20-%20ASQT/ASQT%20-%201.md): Course intro and CO/PO mapping, basics of statistics, population vs. sample, sampling errors 
